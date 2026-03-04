@@ -98,7 +98,7 @@ function App() {
             name="mode"
             value="Online-mode" // ye wo value h jo button ke pass lgegi
             id="Online-mode"
-            chekced={FormData.mode === "Online-mode"}
+          //  checked={FormData.mode === "Online-mode"}// this line is not mandatory
             // this line is not mandatory it is working without it here we already  given a value which store the label on which we clicked the element
             // this line is used to make sure that the radio button on we clicked is marked as true
           ></input>
@@ -110,7 +110,7 @@ function App() {
             name="mode"
             value="Offline-mode"
             id="Offline-mode"
-            chekced={FormData.mode === "Offline-mode"}
+            checked={FormData.mode === "Offline-mode"}
           ></input>
           <label htmlFor="Offline-mode">Offine-Mode</label>
           <legend>MODE</legend>
